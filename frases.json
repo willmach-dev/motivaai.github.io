@@ -1,0 +1,502 @@
+[
+  {
+    "id": "1",
+    "texto": "O sucesso é a soma de pequenos esforços repetidos dia após dia.",
+    "autor": "Robert Collier"
+  },
+  {
+    "id": "2",
+    "texto": "Acredite em si mesmo e tudo será possível.",
+    "autor": "Anônimo"
+  },
+  {
+    "id": "3",
+    "texto": "O único modo de fazer um excelente trabalho é amar o que você faz.",
+    "autor": "Steve Jobs"
+  },
+  {
+    "id": "4",
+    "texto": "Não espere por oportunidades, crie-as.",
+    "autor": "George Bernard Shaw"
+  },
+  {
+    "id": "5",
+    "texto": "A persistência é o caminho do êxito.",
+    "autor": "Charles Chaplin"
+  },
+  {
+    "id": "6",
+    "texto": "O fracasso é apenas a oportunidade de recomeçar com mais inteligência.",
+    "autor": "Henry Ford"
+  },
+  {
+    "id": "7",
+    "texto": "A motivação é o que faz você começar. O hábito é o que faz você continuar.",
+    "autor": "Jim Rohn"
+  },
+  {
+    "id": "8",
+    "texto": "Daqui a um ano, você vai desejar ter começado hoje.",
+    "autor": "Karen Lamb"
+  },
+  {
+    "id": "9",
+    "texto": "Tudo o que você sempre quis está do outro lado do medo.",
+    "autor": "George Addair"
+  },
+  {
+    "id": "10",
+    "texto": "Se você não pode fazer grandes coisas, faça pequenas coisas de uma forma grandiosa.",
+    "autor": "Napoleon Hill"
+  },
+  {
+    "id": "11",
+    "texto": "O sucesso não é o final, o fracasso não é fatal: é a coragem de continuar que conta.",
+    "autor": "Winston Churchill"
+  },
+  {
+    "id": "12",
+    "texto": "A vida é 10% o que acontece com você e 90% como você reage a isso.",
+    "autor": "Charles R. Swindoll"
+  },
+  {
+    "id": "13",
+    "texto": "Não tenha medo de desistir do bom para perseguir o ótimo.",
+    "autor": "John D. Rockefeller"
+  },
+  {
+    "id": "14",
+    "texto": "Eu não falhei. Só descobri 10 mil caminhos que não funcionam.",
+    "autor": "Thomas Edison"
+  },
+  {
+    "id": "15",
+    "texto": "Se você traçar metas absurdamente altas e falhar, seu fracasso será muito melhor que o sucesso de todos.",
+    "autor": "James Cameron"
+  },
+  {
+    "id": "16",
+    "texto": "A lógica pode levar de A a B. A imaginação leva a qualquer lugar.",
+    "autor": "Albert Einstein"
+  },
+  {
+    "id": "17",
+    "texto": "Sonhe grande e ouse falhar.",
+    "autor": "Norman Vaughan"
+  },
+  {
+    "id": "18",
+    "texto": "Faça o que você pode, com o que você tem, onde você estiver.",
+    "autor": "Theodore Roosevelt"
+  },
+  {
+    "id": "19",
+    "texto": "A única maneira de prever o futuro é criá-lo.",
+    "autor": "Peter Drucker"
+  },
+  {
+    "id": "20",
+    "texto": "A melhor época para plantar uma árvore foi há 20 anos. A segunda melhor é agora.",
+    "autor": "Provérbio Chinês"
+  },
+  {
+    "id": "21",
+    "texto": "Liderança não é uma posição ou um título, é ação e exemplo.",
+    "autor": "Cory Booker"
+  },
+  {
+    "id": "22",
+    "texto": "O pessimista vê dificuldade em cada oportunidade; o otimista vê oportunidade em cada dificuldade.",
+    "autor": "Winston Churchill"
+  },
+  {
+    "id": "23",
+    "texto": "Você perde 100% dos tiros que não dá.",
+    "autor": "Wayne Gretzky"
+  },
+  {
+    "id": "24",
+    "texto": "A disciplina é a ponte entre metas e realizações.",
+    "autor": "Jim Rohn"
+  },
+  {
+    "id": "25",
+    "texto": "O segredo do sucesso é a constância do objetivo.",
+    "autor": "Benjamin Disraeli"
+  },
+  {
+    "id": "26",
+    "texto": "Aja como se o que você faz fizesse diferença. Faz.",
+    "autor": "William James"
+  },
+  {
+    "id": "27",
+    "texto": "Qualidade não é um ato, é um hábito.",
+    "autor": "Aristóteles"
+  },
+  {
+    "id": "28",
+    "texto": "Nunca é tarde demais para ser o que você poderia ter sido.",
+    "autor": "George Eliot"
+  },
+  {
+    "id": "29",
+    "texto": "Mude seus pensamentos e você mudará seu mundo.",
+    "autor": "Norman Vincent Peale"
+  },
+  {
+    "id": "30",
+    "texto": "Não deixe que o ruído da opinião alheia calar a sua voz interior.",
+    "autor": "Steve Jobs"
+  },
+  {
+    "id": "31",
+    "texto": "O talento vence jogos, mas só o trabalho em equipe ganha campeonatos.",
+    "autor": "Michael Jordan"
+  },
+  {
+    "id": "32",
+    "texto": "A sorte favorece a mente preparada.",
+    "autor": "Louis Pasteur"
+  },
+  {
+    "id": "33",
+    "texto": "Quem tem um 'porquê' enfrenta qualquer 'como'.",
+    "autor": "Viktor Frankl"
+  },
+  {
+    "id": "34",
+    "texto": "A simplicidade é o último grau de sofisticação.",
+    "autor": "Leonardo da Vinci"
+  },
+  {
+    "id": "35",
+    "texto": "Se você acha que a educação é cara, experimente a ignorância.",
+    "autor": "Derek Bok"
+  },
+  {
+    "id": "36",
+    "texto": "Nada é permanente, exceto a mudança.",
+    "autor": "Heráclito"
+  },
+  {
+    "id": "37",
+    "texto": "A criatividade é a inteligência se divertindo.",
+    "autor": "Albert Einstein"
+  },
+  {
+    "id": "38",
+    "texto": "Seja a mudança que você deseja ver no mundo.",
+    "autor": "Mahatma Gandhi"
+  },
+  {
+    "id": "39",
+    "texto": "Aprenda as regras como um profissional, para que você possa quebrá-las como um artista.",
+    "autor": "Pablo Picasso"
+  },
+  {
+    "id": "40",
+    "texto": "O sucesso geralmente vem para aqueles que estão ocupados demais para procurar por ele.",
+    "autor": "Henry David Thoreau"
+  },
+  {
+    "id": "41",
+    "texto": "Não se limite. Muitas pessoas se limitam ao que acham que podem fazer.",
+    "autor": "Mary Kay Ash"
+  },
+  {
+    "id": "42",
+    "texto": "Se você pode sonhar, você pode realizar.",
+    "autor": "Walt Disney"
+  },
+  {
+    "id": "43",
+    "texto": "A coragem não é a ausência de medo, mas a conquista dele.",
+    "autor": "Nelson Mandela"
+  },
+  {
+    "id": "44",
+    "texto": "O impossível é apenas uma opinião.",
+    "autor": "Paulo Coelho"
+  },
+  {
+    "id": "45",
+    "texto": "Tente uma, duas, três vezes e se possível tente a quarta, a quinta e quantas vezes for necessário.",
+    "autor": "Winston Churchill"
+  },
+  {
+    "id": "46",
+    "texto": "Não sabendo que era impossível, foi lá e fez.",
+    "autor": "Jean Cocteau"
+  },
+  {
+    "id": "47",
+    "texto": "A mente é tudo. O que você pensa, você se torna.",
+    "autor": "Buda"
+  },
+  {
+    "id": "48",
+    "texto": "Obstáculos são aquelas coisas assustadoras que você vê quando tira os olhos de seu objetivo.",
+    "autor": "Henry Ford"
+  },
+  {
+    "id": "49",
+    "texto": "A melhor maneira de prever o futuro é inventá-lo.",
+    "autor": "Alan Kay"
+  },
+  {
+    "id": "50",
+    "texto": "Foco é dizer não.",
+    "autor": "Steve Jobs"
+  },
+    {
+    "id": "51",
+    "texto": "A adversidade desperta em nós capacidades que, em circunstâncias favoráveis, teriam ficado adormecidas.",
+    "autor": "Horácio"
+  },
+  {
+    "id": "52",
+    "texto": "O que você faz hoje pode melhorar todos os seus amanhãs.",
+    "autor": "Ralph Marston"
+  },
+  {
+    "id": "53",
+    "texto": "Não deixe o medo de perder ser maior que a excitação de ganhar.",
+    "autor": "Robert Kiyosaki"
+  },
+  {
+    "id": "54",
+    "texto": "Se você quer viver uma vida feliz, amarre-se a uma meta, não às pessoas nem às coisas.",
+    "autor": "Albert Einstein"
+  },
+  {
+    "id": "55",
+    "texto": "A energia e a persistência conquistam todas as coisas.",
+    "autor": "Benjamin Franklin"
+  },
+  {
+    "id": "56",
+    "texto": "A única jornada impossível é a que você nunca começa.",
+    "autor": "Tony Robbins"
+  },
+  {
+    "id": "57",
+    "texto": "O sucesso não acontece por acaso. É trabalho duro, perseverança, aprendizado, estudo e sacrifício.",
+    "autor": "Pelé"
+  },
+  {
+    "id": "58",
+    "texto": "Você é o autor da sua própria história. Se não gosta do cenário, mude-o.",
+    "autor": "Anônimo"
+  },
+  {
+    "id": "59",
+    "texto": "Não se deixe intimidar pelo que você não sabe. A ignorância pode ser sua maior força se você souber usá-la para aprender.",
+    "autor": "Sara Blakely"
+  },
+  {
+    "id": "60",
+    "texto": "A inovação distingue um líder de um seguidor.",
+    "autor": "Steve Jobs"
+  },
+  {
+    "id": "61",
+    "texto": "A vontade de se preparar tem que ser maior do que a vontade de vencer.",
+    "autor": "Bob Knight"
+  },
+  {
+    "id": "62",
+    "texto": "O homem que não tem imaginação não tem asas.",
+    "autor": "Muhammad Ali"
+  },
+  {
+    "id": "63",
+    "texto": "Acredite que você pode, assim você já está no meio do caminho.",
+    "autor": "Theodore Roosevelt"
+  },
+  {
+    "id": "64",
+    "texto": "Os desafios são o que tornam a vida interessante e superá-los é o que dá sentido à vida.",
+    "autor": "Joshua J. Marine"
+  },
+  {
+    "id": "65",
+    "texto": "Se a oportunidade não bater, construa uma porta.",
+    "autor": "Milton Berle"
+  },
+  {
+    "id": "66",
+    "texto": "Comece de onde você está. Use o que você tiver. Faça o que você puder.",
+    "autor": "Arthur Ashe"
+  },
+  {
+    "id": "67",
+    "texto": "Sucesso é a habilidade de ir de fracasso em fracasso sem perder o entusiasmo.",
+    "autor": "Winston Churchill"
+  },
+  {
+    "id": "68",
+    "texto": "A diferença entre o impossível e o possível reside na determinação de uma pessoa.",
+    "autor": "Tommy Lasorda"
+  },
+  {
+    "id": "69",
+    "texto": "Não importa o quão devagar você vá, desde que você não pare.",
+    "autor": "Confúcio"
+  },
+  {
+    "id": "70",
+    "texto": "Seja tão bom que eles não possam te ignorar.",
+    "autor": "Steve Martin"
+  },
+  {
+    "id": "71",
+    "texto": "Aja como se fosse impossível falhar.",
+    "autor": "Dorothea Brande"
+  },
+  {
+    "id": "72",
+    "texto": "O tempo é o recurso mais escasso e, a menos que seja gerenciado, nada mais pode ser gerenciado.",
+    "autor": "Peter Drucker"
+  },
+  {
+    "id": "73",
+    "texto": "A melhor maneira de começar é parar de falar e começar a fazer.",
+    "autor": "Walt Disney"
+  },
+  {
+    "id": "74",
+    "texto": "Ninguém pode fazer você se sentir inferior sem o seu consentimento.",
+    "autor": "Eleanor Roosevelt"
+  },
+  {
+    "id": "75",
+    "texto": "A vitória pertence aos mais perseverantes.",
+    "autor": "Napoleão Bonaparte"
+  },
+  {
+    "id": "76",
+    "texto": "O talento é dado por Deus. Seja humilde. A fama é dada pelo homem. Seja grato. A presunção é dada por você. Tenha cuidado.",
+    "autor": "John Wooden"
+  },
+  {
+    "id": "77",
+    "texto": "Não levante a voz, melhore o seu argumento.",
+    "autor": "Desmond Tutu"
+  },
+  {
+    "id": "78",
+    "texto": "Para ter o que poucos têm, faça o que poucos fazem.",
+    "autor": "Anônimo"
+  },
+  {
+    "id": "79",
+    "texto": "Um líder é um vendedor de esperança.",
+    "autor": "Napoleão Bonaparte"
+  },
+  {
+    "id": "80",
+    "texto": "Seus clientes mais insatisfeitos são sua maior fonte de aprendizado.",
+    "autor": "Bill Gates"
+  },
+  {
+    "id": "81",
+    "texto": "Inteligência é a capacidade de se adaptar à mudança.",
+    "autor": "Stephen Hawking"
+  },
+  {
+    "id": "82",
+    "texto": "Não conte os dias, faça os dias contarem.",
+    "autor": "Muhammad Ali"
+  },
+  {
+    "id": "83",
+    "texto": "Felicidade é a certeza de que a nossa vida não está se passando inutilmente.",
+    "autor": "Érico Veríssimo"
+  },
+  {
+    "id": "84",
+    "texto": "O risco de uma decisão errada é preferível ao terror da indecisão.",
+    "autor": "Maimônides"
+  },
+  {
+    "id": "85",
+    "texto": "Não deixe que a perfeição seja inimiga do bom.",
+    "autor": "Voltaire"
+  },
+  {
+    "id": "86",
+    "texto": "Viver é a coisa mais rara do mundo. A maioria das pessoas apenas existe.",
+    "autor": "Oscar Wilde"
+  },
+  {
+    "id": "87",
+    "texto": "Transportai um punhado de terra todos os dias e fareis uma montanha.",
+    "autor": "Confúcio"
+  },
+  {
+    "id": "88",
+    "texto": "O homem superior atribui a culpa a si próprio; o homem comum aos outros.",
+    "autor": "Confúcio"
+  },
+  {
+    "id": "89",
+    "texto": "A única segurança verdadeira na vida vem de saber que a cada dia você está melhorando de alguma forma.",
+    "autor": "Tony Robbins"
+  },
+  {
+    "id": "90",
+    "texto": "Nunca deixe que as chances de falhar o impeçam de tentar.",
+    "autor": "Anônimo"
+  },
+  {
+    "id": "91",
+    "texto": "A vida é um eco. Se você não está gostando do que está recebendo, observe o que está emitindo.",
+    "autor": "Anônimo"
+  },
+  {
+    "id": "92",
+    "texto": "Motivação é o que te faz começar. Hábito é o que te faz continuar.",
+    "autor": "Jim Ryun"
+  },
+  {
+    "id": "93",
+    "texto": "O maior perigo para a maioria de nós não é que nosso objetivo seja muito alto e não o alcancemos, mas que seja muito baixo e o alcancemos.",
+    "autor": "Michelangelo"
+  },
+  {
+    "id": "94",
+    "texto": "A chave para a felicidade é sonhar; a chave para o sucesso é tornar os sonhos realidade.",
+    "autor": "Anônimo"
+  },
+  {
+    "id": "95",
+    "texto": "Aquele que tem um porquê para viver pode suportar quase qualquer como.",
+    "autor": "Friedrich Nietzsche"
+  },
+  {
+    "id": "96",
+    "texto": "A excelência não é um feito, mas um hábito.",
+    "autor": "Aristóteles"
+  },
+  {
+    "id": "97",
+    "texto": "Só evite fazer algo hoje se você quiser morrer e deixar inacabado.",
+    "autor": "Pablo Picasso"
+  },
+  {
+    "id": "98",
+    "texto": "A genialidade é 1% inspiração e 99% transpiração.",
+    "autor": "Thomas Edison"
+  },
+  {
+    "id": "99",
+    "texto": "Se você não valorizar o seu tempo, os outros também não o farão.",
+    "autor": "Kim Garst"
+  },
+  {
+    "id": "100",
+    "texto": "O impossível existe até que alguém duvide dele e prove o contrário.",
+    "autor": "Albert Einstein"
+  }
+]

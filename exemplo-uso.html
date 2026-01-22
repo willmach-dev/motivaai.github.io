@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exemplo de Uso da API</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 50px auto;
+            padding: 20px;
+            background: #f5f5f5;
+        }
+        .container {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #667eea;
+        }
+        .frase-box {
+            background: #f8f9fa;
+            padding: 20px;
+            border-left: 4px solid #667eea;
+            margin: 20px 0;
+            border-radius: 5px;
+        }
+        .frase-texto {
+            font-size: 1.2em;
+            font-style: italic;
+            color: #333;
+            margin-bottom: 10px;
+        }
+        .frase-autor {
+            color: #666;
+        }
+        button {
+            background: #667eea;
+            color: white;
+            border: none;
+            padding: 12px 24px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+            margin-top: 10px;
+        }
+        button:hover {
+            background: #5568d3;
+        }
+        code {
+            background: #f4f4f4;
+            padding: 2px 6px;
+            border-radius: 3px;
+            font-family: 'Courier New', monospace;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>💪 Exemplo de Uso da API</h1>
+        <p>Este é um exemplo de como usar a API de frases motivacionais.</p>
+        
+        <div class="frase-box" id="fraseBox">
+            <p>Clique no botão para obter uma frase motivacional!</p>
+        </div>
+        
+        <button onclick="obterFrase()">🔄 Obter Nova Frase</button>
+        
+        <hr style="margin: 30px 0;">
+        
+        <h2>📚 Como usar em seu projeto:</h2>
+        
+        <h3>Opção 1: Usando api.js</h3>
+        <pre style="background: #f4f4f4; padding: 15px; border-radius: 5px; overflow-x: auto;"><code>&lt;script src="api.js"&gt;&lt;/script&gt;
+&lt;script&gt;
+  obterFraseAleatoria()
+    .then(frase => {
+      console.log(frase.texto);
+      console.log('—', frase.autor);
+    });
+&lt;/script&gt;</code></pre>
+        
+        <h3>Opção 2: Carregando JSON diretamente</h3>
+        <pre style="background: #f4f4f4; padding: 15px; border-radius: 5px; overflow-x: auto;"><code>fetch('frases.json')
+  .then(response => response.json())
+  .then(frases => {
+    const frase = frases[Math.floor(Math.random() * frases.length)];
+    console.log(frase);
+  });</code></pre>
+    </div>
+
+    <script src="api.js"></script>
+    <script>
+        async function obterFrase() {
+            const fraseBox = document.getElementById('fraseBox');
+            fraseBox.innerHTML = '<p>Carregando...</p>';
+            
+            try {
+                const frase = await obterFraseAleatoria();
+                fraseBox.innerHTML = `
+                    <div class="frase-texto">"${frase.texto}"</div>
+                    <div class="frase-autor">— ${frase.autor}</div>
+                `;
+            } catch (error) {
+                fraseBox.innerHTML = `<p style="color: red;">Erro: ${error.message}</p>`;
+            }
+        }
+        
+        // Carregar uma frase ao abrir a página
+        obterFrase();
+    </script>
+</body>
+</html>
+

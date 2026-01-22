@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>💪 Frases Motivacionais</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            width: 100%;
+            text-align: center;
+        }
+
+        .frase-card {
+            background: white;
+            border-radius: 20px;
+            padding: 60px 40px;
+            margin-bottom: 30px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            animation: fadeIn 0.8s ease-in;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .frase-texto {
+            font-size: 2em;
+            color: #333;
+            font-style: italic;
+            line-height: 1.6;
+            margin-bottom: 30px;
+            font-weight: 300;
+        }
+
+        .frase-autor {
+            font-size: 1.2em;
+            color: #667eea;
+            font-weight: 600;
+        }
+
+        .btn {
+            background: white;
+            color: #667eea;
+            border: 2px solid white;
+            padding: 15px 40px;
+            border-radius: 50px;
+            font-size: 1.1em;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+            margin: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+
+        .btn:hover {
+            background: transparent;
+            color: white;
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+        }
+
+        .api-section {
+            background: rgba(255,255,255,0.95);
+            border-radius: 15px;
+            padding: 30px;
+            margin-top: 30px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+
+        .api-section h2 {
+            color: #333;
+            margin-bottom: 20px;
+            font-size: 1.5em;
+        }
+
+        .api-info {
+            text-align: left;
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 10px;
+            margin: 15px 0;
+            border-left: 4px solid #667eea;
+        }
+
+        .api-info h3 {
+            color: #667eea;
+            margin-bottom: 10px;
+            font-size: 1.1em;
+        }
+
+        .code-block {
+            background: #1e1e1e;
+            color: #d4d4d4;
+            padding: 15px;
+            border-radius: 8px;
+            font-family: 'Courier New', monospace;
+            font-size: 0.9em;
+            overflow-x: auto;
+            margin: 10px 0;
+            text-align: left;
+        }
+
+        .code-block code {
+            color: #4ec9b0;
+        }
+
+        .loading {
+            display: inline-block;
+            width: 20px;
+            height: 20px;
+            border: 3px solid rgba(102, 126, 234, 0.3);
+            border-radius: 50%;
+            border-top-color: #667eea;
+            animation: spin 1s ease-in-out infinite;
+        }
+
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+
+        .footer {
+            color: white;
+            margin-top: 30px;
+            opacity: 0.8;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="frase-card" id="fraseCard">
+            <div class="frase-texto" id="fraseTexto">
+                <div class="loading"></div>
+            </div>
+            <div class="frase-autor" id="fraseAutor"></div>
+        </div>
+
+        <button class="btn" onclick="obterNovaFrase()">🔄 Nova Frase</button>
+
+        <div class="api-section">
+            <h2>📡 Como usar a API</h2>
+            
+            <div class="api-info">
+                <h3>🌐 Endpoint</h3>
+                <p>Para obter todas as frases em JSON:</p>
+                <div class="code-block">
+GET <code>https://willmach-dev.github.io/motivaai.github.io/frases.json</code>
+                </div>
+            </div>
+
+            <div class="api-info">
+                <h3>🐍 Python</h3>
+                <div class="code-block">
+<code>import</code> requests
+<code>import</code> random
+
+url = <code>"https://willmach-dev.github.io/motivaai.github.io/frases.json"</code>
+response = requests.get(url)
+frases = response.json()
+
+<code># Selecionar uma frase aleatória</code>
+frase = random.choice(frases)
+print(frase[<code>"texto"</code>])
+                </div>
+            </div>
+
+            <div class="api-info">
+                <h3>💻 JavaScript</h3>
+                <div class="code-block">
+fetch(<code>'https://willmach-dev.github.io/motivaai.github.io/frases.json'</code>)
+  .then(response => response.json())
+  .then(frases => {
+    <code>const</code> frase = frases[Math.floor(Math.random() * frases.length)];
+    console.log(frase);
+  });
+                </div>
+            </div>
+
+            <div class="api-info">
+                <h3>📋 Formato da Resposta</h3>
+                <div class="code-block">
+{
+  <code>"id"</code>: <code>"1"</code>,
+  <code>"texto"</code>: <code>"O sucesso é a soma de pequenos esforços..."</code>,
+  <code>"autor"</code>: <code>"Robert Collier"</code>
+}
+                </div>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>💪 API de Frases Motivacionais</p>
+        </div>
+    </div>
+
+    <script>
+        async function obterFraseAleatoria() {
+            try {
+                const response = await fetch('frases.json');
+                if (!response.ok) {
+                    throw new Error('Erro ao carregar frases');
+                }
+                
+                const frases = await response.json();
+                if (frases.length === 0) {
+                    throw new Error('Nenhuma frase disponível');
+                }
+                
+                return frases[Math.floor(Math.random() * frases.length)];
+            } catch (error) {
+                console.error('Erro:', error);
+                return {
+                    texto: 'Erro ao carregar frase. Tente novamente.',
+                    autor: 'Sistema'
+                };
+            }
+        }
+
+        async function exibirFrase() {
+            const fraseTexto = document.getElementById('fraseTexto');
+            const fraseAutor = document.getElementById('fraseAutor');
+            
+            fraseTexto.innerHTML = '<div class="loading"></div>';
+            fraseAutor.textContent = '';
+            
+            const frase = await obterFraseAleatoria();
+            
+            fraseTexto.textContent = `"${frase.texto}"`;
+            fraseAutor.textContent = `— ${frase.autor}`;
+            
+            // Animação
+            document.getElementById('fraseCard').style.animation = 'none';
+            setTimeout(() => {
+                document.getElementById('fraseCard').style.animation = 'fadeIn 0.8s ease-in';
+            }, 10);
+        }
+
+        function obterNovaFrase() {
+            exibirFrase();
+        }
+
+        // Carregar frase ao abrir a página
+        exibirFrase();
+    </script>
+</body>
+</html>

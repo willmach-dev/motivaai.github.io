@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerenciador de Frases - Admin</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        header {
+            text-align: center;
+            color: white;
+            margin-bottom: 30px;
+        }
+
+        h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+        }
+
+        .card {
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            margin-bottom: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            color: #333;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 12px;
+            border: 2px solid #e0e0e0;
+            border-radius: 8px;
+            font-size: 16px;
+            font-family: inherit;
+            transition: border-color 0.3s;
+        }
+
+        input:focus, textarea:focus {
+            outline: none;
+            border-color: #667eea;
+        }
+
+        textarea {
+            resize: vertical;
+            min-height: 100px;
+        }
+
+        .btn {
+            padding: 12px 24px;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+            margin-right: 10px;
+            margin-bottom: 10px;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+        }
+
+        .btn-secondary {
+            background: #6c757d;
+            color: white;
+        }
+
+        .btn-secondary:hover {
+            background: #5a6268;
+        }
+
+        .btn-danger {
+            background: #dc3545;
+            color: white;
+        }
+
+        .btn-danger:hover {
+            background: #c82333;
+        }
+
+        .btn-info {
+            background: #17a2b8;
+            color: white;
+        }
+
+        .btn-info:hover {
+            background: #138496;
+        }
+
+        .btn-small {
+            padding: 6px 12px;
+            font-size: 14px;
+        }
+
+        .frases-list {
+            margin-top: 20px;
+        }
+
+        .frase-item {
+            background: #f8f9fa;
+            border-left: 4px solid #667eea;
+            padding: 20px;
+            margin-bottom: 15px;
+            border-radius: 8px;
+            transition: transform 0.2s;
+        }
+
+        .frase-item:hover {
+            transform: translateX(5px);
+        }
+
+        .frase-texto {
+            font-size: 1.1em;
+            color: #333;
+            margin-bottom: 10px;
+            font-style: italic;
+        }
+
+        .frase-meta {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            color: #666;
+            font-size: 0.9em;
+        }
+
+        .frase-actions {
+            display: flex;
+            gap: 10px;
+        }
+
+        .json-editor {
+            margin-top: 20px;
+        }
+
+        .json-textarea {
+            font-family: 'Courier New', monospace;
+            font-size: 14px;
+            min-height: 200px;
+        }
+
+        .empty-state {
+            text-align: center;
+            padding: 40px;
+            color: #999;
+        }
+
+        .empty-state-icon {
+            font-size: 4em;
+            margin-bottom: 20px;
+        }
+
+        .warning {
+            background: #fff3cd;
+            border-left: 4px solid #ffc107;
+            padding: 15px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            color: #856404;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>⚙️ Gerenciador de Frases - Admin</h1>
+            <p style="opacity: 0.9;">Edite o arquivo frases.json diretamente no repositório GitHub</p>
+        </header>
+
+        <div class="warning">
+            <strong>⚠️ Atenção:</strong> Esta página é apenas para visualização e teste local. 
+            Para adicionar frases, edite o arquivo <code>frases.json</code> diretamente no GitHub.
+        </div>
+
+        <div class="card">
+            <h2>Gerenciar JSON (Local)</h2>
+            <p>Você pode importar/exportar o arquivo JSON completo:</p>
+            <button class="btn btn-info" onclick="exportarJSON()">📥 Exportar JSON</button>
+            <button class="btn btn-info" onclick="document.getElementById('importFile').click()">📤 Importar JSON</button>
+            <input type="file" id="importFile" accept=".json" style="display: none;" onchange="importarJSON(event)">
+            <div class="json-editor">
+                <label for="jsonEditor">Editar JSON diretamente:</label>
+                <textarea id="jsonEditor" class="json-textarea" placeholder='[{"id":"1","texto":"Sua frase","autor":"Autor"}]'></textarea>
+                <button class="btn btn-primary" onclick="salvarJSON()">💾 Salvar JSON (Local)</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>Suas Frases</h2>
+            <div id="frasesList" class="frases-list">
+                <div style="text-align: center; padding: 20px; color: #666;">Carregando frases...</div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        let frases = [];
+        let editandoId = null;
+
+        // Carregar frases ao carregar a página
+        window.addEventListener('DOMContentLoaded', async () => {
+            await carregarFrases();
+            atualizarEditorJSON();
+        });
+
+        // Carregar frases do JSON ou localStorage
+        async function carregarFrases() {
+            try {
+                const response = await fetch('frases.json');
+                if (response.ok) {
+                    frases = await response.json();
+                } else {
+                    const frasesSalvas = localStorage.getItem('frases');
+                    if (frasesSalvas) {
+                        frases = JSON.parse(frasesSalvas);
+                    } else {
+                        frases = [];
+                    }
+                }
+                salvarNoLocalStorage();
+                exibirFrases();
+            } catch (error) {
+                const frasesSalvas = localStorage.getItem('frases');
+                if (frasesSalvas) {
+                    frases = JSON.parse(frasesSalvas);
+                    salvarNoLocalStorage();
+                    exibirFrases();
+                } else {
+                    document.getElementById('frasesList').innerHTML = 
+                        '<div class="empty-state"><div class="empty-state-icon">⚠️</div><p>Erro ao carregar frases</p></div>';
+                }
+            }
+        }
+
+        // Salvar no localStorage
+        function salvarNoLocalStorage() {
+            localStorage.setItem('frases', JSON.stringify(frases));
+        }
+
+        // Exibir frases na lista
+        function exibirFrases() {
+            const frasesList = document.getElementById('frasesList');
+            
+            if (frases.length === 0) {
+                frasesList.innerHTML = `
+                    <div class="empty-state">
+                        <div class="empty-state-icon">📝</div>
+                        <p>Nenhuma frase cadastrada ainda.</p>
+                    </div>
+                `;
+                return;
+            }
+
+            frasesList.innerHTML = frases.map(frase => `
+                <div class="frase-item">
+                    <div class="frase-texto">"${frase.texto}"</div>
+                    <div class="frase-meta">
+                        <span>— ${frase.autor}</span>
+                        <span>ID: ${frase.id}</span>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        // Exportar JSON
+        function exportarJSON() {
+            const dataStr = JSON.stringify(frases, null, 2);
+            const dataBlob = new Blob([dataStr], { type: 'application/json' });
+            const url = URL.createObjectURL(dataBlob);
+            const link = document.createElement('a');
+            link.href = url;
+            link.download = 'frases.json';
+            link.click();
+            URL.revokeObjectURL(url);
+        }
+
+        // Importar JSON
+        function importarJSON(event) {
+            const file = event.target.files[0];
+            if (!file) return;
+
+            const reader = new FileReader();
+            reader.onload = (e) => {
+                try {
+                    const jsonData = JSON.parse(e.target.result);
+                    if (Array.isArray(jsonData)) {
+                        frases = jsonData;
+                        salvarNoLocalStorage();
+                        atualizarEditorJSON();
+                        carregarFrases();
+                        alert('JSON importado com sucesso!');
+                    } else {
+                        alert('Erro: O JSON deve ser um array de frases');
+                    }
+                } catch (error) {
+                    alert('Erro ao importar JSON: ' + error.message);
+                }
+            };
+            reader.readAsText(file);
+        }
+
+        // Atualizar editor JSON
+        function atualizarEditorJSON() {
+            document.getElementById('jsonEditor').value = JSON.stringify(frases, null, 2);
+        }
+
+        // Salvar JSON do editor (apenas local)
+        function salvarJSON() {
+            try {
+                const jsonData = JSON.parse(document.getElementById('jsonEditor').value);
+                if (Array.isArray(jsonData)) {
+                    frases = jsonData;
+                    salvarNoLocalStorage();
+                    carregarFrases();
+                    alert('JSON salvo localmente! (Para publicar, edite o arquivo no GitHub)');
+                } else {
+                    alert('Erro: O JSON deve ser um array de frases');
+                }
+            } catch (error) {
+                alert('Erro ao salvar JSON: ' + error.message);
+            }
+        }
+    </script>
+</body>
+</html>
+

@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>API de Frases Motivacionais</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Courier New', monospace;
+            background: #1e1e1e;
+            color: #d4d4d4;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            width: 100%;
+            background: #252526;
+            border-radius: 10px;
+            padding: 30px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+        }
+
+        h1 {
+            color: #4ec9b0;
+            margin-bottom: 20px;
+            font-size: 1.8em;
+        }
+
+        .json-output {
+            background: #1e1e1e;
+            border: 1px solid #3e3e42;
+            border-radius: 5px;
+            padding: 20px;
+            margin-top: 20px;
+            white-space: pre-wrap;
+            word-wrap: break-word;
+            font-size: 14px;
+            line-height: 1.6;
+            max-height: 70vh;
+            overflow-y: auto;
+        }
+
+        .info {
+            color: #858585;
+            margin-bottom: 20px;
+            font-size: 0.9em;
+        }
+
+        .refresh-btn {
+            background: #0e639c;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 14px;
+            margin-top: 15px;
+        }
+
+        .refresh-btn:hover {
+            background: #1177bb;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>💪 API de Frases Motivacionais</h1>
+        <div class="info">
+            Endpoint: GET /api.html ou use api.js<br>
+            Retorna uma frase motivacional aleatória em JSON
+        </div>
+        <div class="json-output" id="jsonOutput">Carregando...</div>
+        <button class="refresh-btn" onclick="obterFrase()">🔄 Obter Nova Frase</button>
+    </div>
+
+    <script>
+        async function obterFrase() {
+            try {
+                // Carregar frases do JSON
+                const response = await fetch('frases.json');
+                let frases = [];
+                
+                if (response.ok) {
+                    frases = await response.json();
+                } else {
+                    // Tentar do localStorage (se estiver na mesma origem)
+                    try {
+                        const frasesSalvas = localStorage.getItem('frases');
+                        if (frasesSalvas) {
+                            frases = JSON.parse(frasesSalvas);
+                        }
+                    } catch (e) {
+                        // Ignorar erro de localStorage
+                    }
+                }
+
+                if (frases.length === 0) {
+                    document.getElementById('jsonOutput').textContent = JSON.stringify({
+                        erro: 'Nenhuma frase encontrada. Adicione frases primeiro.'
+                    }, null, 2);
+                    return;
+                }
+
+                // Selecionar frase aleatória
+                const fraseAleatoria = frases[Math.floor(Math.random() * frases.length)];
+                
+                // Exibir como JSON formatado
+                document.getElementById('jsonOutput').textContent = JSON.stringify(fraseAleatoria, null, 2);
+            } catch (error) {
+                document.getElementById('jsonOutput').textContent = JSON.stringify({
+                    erro: 'Erro ao carregar frases: ' + error.message
+                }, null, 2);
+            }
+        }
+
+        // Carregar frase ao abrir a página
+        obterFrase();
+
+        // Se for acessado via fetch, retornar JSON diretamente
+        if (typeof window !== 'undefined' && window.location.search.includes('format=json')) {
+            obterFrase().then(() => {
+                const output = document.getElementById('jsonOutput').textContent;
+                document.body.innerHTML = '<pre>' + output + '</pre>';
+            });
+        }
+    </script>
+</body>
+</html>
+
